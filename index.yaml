@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  swamy:
+  - apiVersion: v2
+    appVersion: latest
+    created: "2025-10-21T05:17:16.275152086Z"
+    description: A Helm chart for Kubernetes
+    digest: 965cfacd678657947f3c125e38fc3498710f4abc746a374d9b0ae73e18ff2759
+    name: swamy
+    type: application
+    urls:
+    - swamy-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-10-21T05:17:16.273445801Z"
